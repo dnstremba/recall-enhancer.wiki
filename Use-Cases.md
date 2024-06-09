@@ -17,4 +17,5 @@
   System repeats steps 2-4 until the queue is not empty.
 * **Extensions (or Alternative Flows):**\
   a*. At any time, Recaller requests display of status of the item.
-  
+* **Special Requirements:**
+  1. Pluggable spaced-repetitions algorithms at step 4. 
