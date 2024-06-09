@@ -5,7 +5,7 @@
 * **Scope:** Recall Enhancer Application
 * **Level:** user goal
 * **Primary Actor:** Recaller
-* **Stakeholders and Interests:**:
+* **Stakeholders and Interests:**
   * Recaller: Wants to be informed about queued items.
 * **Preconditions:**  At least one item must be created.
 * **Success Guarantee (or Postconditions):** Recall for each item is rescheduled.
