@@ -14,7 +14,7 @@
   1. System represents the current item to be recalled.
   1. Recaller finishes retaining process and rates the quality of repetition response on a scale.
   1. System recalculates next inter-repetition interval and logs completed recalls.\
-  System repeats steps 2-4 until the queue is not empty.
+  System repeats steps 2-4 unless the queue is empty.
 * **Extensions (or Alternative Flows):**\
   a*. At any time, Recaller requests display of status of the item.
 * **Special Requirements:**
